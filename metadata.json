@@ -1,0 +1,6 @@
+{
+  "name": "Retail AI Analytics Dashboard",
+  "description": "An enterprise-grade e-commerce analytics dashboard for cosmetics and skincare retail, visualizing K-Means customer clustering and Apriori market basket analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
